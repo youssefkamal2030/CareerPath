@@ -9,7 +9,7 @@ namespace CareerPath.Domain.Identity
         public string? ProfileID { get; set; }
         public DateTime CreatedAt { get; private set; }
         public virtual UserProfile? Profile { get; private set; }
-
+        public string Role { get; set; } = "User";
         private ApplicationUser() { }
 
         public ApplicationUser(string email, string password, string username = null) : base(email)

@@ -54,12 +54,7 @@ namespace CareerPath.Application.Services
         /// <param name="job">The job being applied for</param>
         public async Task SendApplicationConfirmationAsync(string applicantEmail, JobDto job)
         {
-            if (string.IsNullOrWhiteSpace(applicantEmail) || !applicantEmail.IsValidEmail())
-            {
-                _logger.LogWarning("Invalid email address for application confirmation: {Email}", applicantEmail);
-                return;
-            }
-
+           
             try
             {
                 await _emailSender.SendJobApplicationConfirmationAsync(

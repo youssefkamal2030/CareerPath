@@ -23,7 +23,7 @@ namespace CareerPath.API.Controllers
         }
 
         [HttpGet("{id}")]
-        public async Task<ActionResult<JobApplicationDto>> GetById(int id)
+        public async Task<ActionResult<JobApplicationDto>> GetById(string id)
         {
             var application = await _jobApplicationService.GetByIdAsync(id);
             if (application == null)

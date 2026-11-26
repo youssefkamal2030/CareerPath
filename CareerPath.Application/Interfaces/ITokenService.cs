@@ -10,7 +10,8 @@ namespace CareerPath.Application.Interfaces
 {
     public interface ITokenService
     {
-        string GenerateToken(ApplicationUser user);
-        ClaimsPrincipal ValidateToken(string token);
-    }
+     
+    string GenerateToken(string userId, string email, string role);
 }
+}
+

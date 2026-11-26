@@ -153,7 +153,7 @@ public static class InfrastructureDIExtensions
         services.AddScoped<IEmailSender, EmailSender>();
         services.AddScoped<IJobRepository, JobRepository>();
         services.AddScoped<IJobsService, JobsService>();
-        services.AddScoped<IJobQueryService, JobQueryService>();
+        // services.AddScoped<IJobQueryService, JobQueryService>();
         services.AddScoped<JobNotificationService>();
         services.AddScoped<ICVAnalysisService, CVAnalysisService>();
         services.AddScoped<ICompanyService, CompanyService>();
@@ -161,7 +161,7 @@ public static class InfrastructureDIExtensions
         
         // Register RAG Pipeline Services
         services.AddScoped<ICVProcessingService, CVProcessingService>();
-        services.AddScoped<IJobMatchingService, JobMatchingService>();
+        // services.AddScoped<IJobMatchingService, JobMatchingService>();
         services.AddScoped<IJobRecommendationPipeline, JobRecommendationPipeline>();
 
         // Register Job Board and Job Management Services

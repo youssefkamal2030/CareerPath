@@ -19,7 +19,7 @@ namespace CareerPath.Application.Services
             _mapper = mapper;
         }
 
-        public async Task<JobApplicationDto> GetByIdAsync(int id)
+        public async Task<JobApplicationDto> GetByIdAsync(string id)
         {
             var application = await _unitOfWork.JobApplications.GetByIdAsync(id);
             return _mapper.Map<JobApplicationDto>(application);

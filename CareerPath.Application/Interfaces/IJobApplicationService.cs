@@ -6,7 +6,7 @@ namespace CareerPath.Application.Interfaces
 {
     public interface IJobApplicationService
     {
-        Task<JobApplicationDto> GetByIdAsync(int id);
+        Task<JobApplicationDto> GetByIdAsync(string id);
         Task<IEnumerable<JobApplicationDto>> GetByUserIdAsync(string userId);
         Task<IEnumerable<JobApplicationDto>> GetJobsAsync();
      
